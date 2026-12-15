@@ -1,0 +1,6 @@
+{
+  "name": "SHIELD HER",
+  "description": "Personal safety web application with emergency SOS, trusted contacts, safety timers, voice trigger, offline PWA support, and privacy-first local storage.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
